@@ -1,0 +1,76 @@
+/* src/index.css */
+
+/* --- Tailwind Base --- */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- Body & Layout --- */
+body {
+  @apply bg-gray-50 text-gray-800 font-sans m-0 p-0;
+}
+
+/* Make sure the main wrapper/container has padding on edges */
+.main-container {
+  @apply px-4 sm:px-6 md:px-8 lg:px-12;
+}
+
+/* --- Links --- */
+a {
+  @apply text-blue-600 hover:text-blue-800 no-underline;
+}
+
+/* --- Header --- */
+header {
+  @apply bg-white shadow-md p-4 flex items-center justify-between;
+}
+
+header .logo {
+  @apply text-2xl font-bold;
+}
+
+header nav a {
+  @apply mx-2 text-gray-700 hover:text-gray-900;
+}
+
+/* --- Product Grid --- */
+.products-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 p-4;
+}
+
+/* --- Product Card --- */
+.product-card {
+  @apply bg-white rounded-lg shadow-md overflow-hidden cursor-pointer transition-transform duration-300 ease-in-out;
+}
+
+.product-card:hover {
+  @apply scale-105;
+}
+
+/* Product image */
+.product-card img {
+  @apply w-full h-48 object-cover;
+}
+
+/* Product content */
+.product-card .card-content {
+  @apply p-4;
+}
+
+.product-card .card-content h2 {
+  @apply text-lg font-semibold mb-2;
+}
+
+.product-card .card-content p {
+  @apply text-gray-600 text-sm;
+}
+
+/* --- Buttons --- */
+.button {
+  @apply bg-blue-600 text-white py-2 px-4 rounded hover:bg-blue-700 transition-colors duration-200;
+}
+
+/* --- Footer --- */
+footer {
+  @apply bg-gray-100 text-gray-700 p-6 text-center;
+}
